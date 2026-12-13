@@ -3,8 +3,8 @@ IndentWidth: 4
 ColumnLimit: 100
 BreakBeforeBraces: Allman
 AllowShortFunctionsOnASingleLine: None
-AllowShortIfStatementsOnASignleLine: Never
-AllowShorsLoopsOnASingleLine: false
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
 PointerAlignment: Left
 NamespaceIndentation: None
 FixNamespaceComments: true
