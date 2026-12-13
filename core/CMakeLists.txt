@@ -1,4 +1,4 @@
-add_library(periplus_code
+add_library(periplus_core
     src/version.cpp)
 add_library(periplus::core ALIAS periplus_core)
 
@@ -10,4 +10,3 @@ target_compile_definitions(periplus_core
 
 target_link_libraries(periplus_core 
     PRIVATE periplus::warnings)
-    
